@@ -1,4 +1,3 @@
-# opkg
 opkg is the package manager used for openwrt and openwrt-zipit. The repository (repo) is [hosted here](https://mozzwald.com/zipit/index.php?dir=openwrt%2Fbleeding_edge%2F) by [mozzwald.com](https://mozzwald.com).
 
 # Configuration

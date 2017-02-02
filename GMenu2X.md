@@ -29,6 +29,22 @@ The bottom status bar displays the following information (from left to right):
 * `r`: reload menu icons
 * `tab`: list running apps
 
+# Default Installed Programs
+
+* applications
+    * links browser: graphical web browser
+    * explorer: file browser
+* settings
+    * USB Mode: switch Zipit USB mode to Device or Host
+* terminals
+    * ash: default busybox shell
+    * nano: text editor
+    * tmux: terminal multiplexer
+* utilities
+    * alsamixer: volume settings
+    * poweroff: shut down the Zipit
+    * reboot: reboot the Zipit
+
 # Multitasking
 Depending on how an application launcher is configured, a program can be started and left running on a virtual terminal (tty). While in gmenu2x you can press the `tab` key to view a list of currently running applications and select one to switch to it.
 

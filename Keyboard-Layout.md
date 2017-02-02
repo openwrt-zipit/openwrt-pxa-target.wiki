@@ -9,6 +9,26 @@ The above image is the current keymap layout for openwrt-zipit. The numbers abov
  * Green: Shift + Control
  * Black: Unused or risk of conflict with neighboring keys
 
+# ebindkeys daemon
+The [ebindkeys daemon](https://github.com/mozzwald/ebindkeys-zipit/tree/bldaemon) allows you to configure special key combos to run shell scripts or programs. This is used on the Zipit for some special functions listed below. It has also been modified with some power management features. The configuration file is located at _/etc/ebindkeysrc_
+
+* `power`: suspend mode (runs /usr/sbin/suspend script; press again to wakeup)
+* `volup`: volume up
+* `voldn`: volume down
+* `ctrl` + `volup`: LCD backlight up
+* `ctrl` + `voldn`: LCD backlight down
+* `shift` + `volup`: Key backlight up
+* `shift` + `voldn`: Key backlight down
+* `home`: onHome script (for gmenu2x)
+* `ctrl` + `options`: turn on/off ebindkeys
+* `ctrl` + `prev`: turn on/off LCD backlight timer
+
+ebindkeys also contains code for a keymouse so that you can use the keyboard as a mouse with certain applications that need it. Holding `ctrl` while using the following keys enables these mouse functions:
+
+* `d-pad`: up, down, left, right mouse cursor movement
+* `stop`: right-click
+* `play`: left-click
+
 # Keymap File
 The Zipit keymap is stored at _/etc/z2.kmap_ and is a compiled keymap format which means it cannot be edited directly with a text editor. You can download the current keymap source from [here](https://mozzwald.com/zipit/deeice/bleeding_edge_euro_keymap.tgz), modify it to your liking and use the _loadkeys_ utility (on a host machine) to convert it back:
 

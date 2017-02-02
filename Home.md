@@ -5,6 +5,7 @@
     1. [SD Card](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Installation#sd-card)
     1. [Internal Flash](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Installation#internal-flash)
 * Basic Usage
+    1. [First Boot Setup](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/First-Boot)
     1. [Keyboard Layout](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Keyboard-Layout)
     1. [Wireless Setup](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Wireless-Setup)
     1. [GMenu2X](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/GMenu2X)
@@ -14,6 +15,7 @@
     1. [u-boot Bootloader](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Boot-Process#u-boot)
     1. [Pre-init](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Boot-Process#pre-init)
     1. [Init](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Boot-Process#init)
+    1. [Init Scripts](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Boot-Process#init-scripts)
 * Package Specific Info
     1. Gmu music player
     1. Links browser

@@ -1,9 +1,9 @@
 # openwrt-zipit Wiki Contents
 
-* [Introduction](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Introduction)
+* [Introduction](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Home#introduction)
 * [Installation](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Installation)
-    1. [SD Card](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Installation)
-    1. [Internal Flash](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Installation)
+    1. [SD Card](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Installation#sd-card)
+    1. [Internal Flash](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Installation#internal-flash)
 * Basic Usage
     1. [Keyboard Layout](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Keyboard-Layout)
     1. [Wireless Setup](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Wireless-Setup)

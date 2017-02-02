@@ -7,8 +7,9 @@
 * Basic Usage
     1. [Keyboard Layout](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Keyboard-Layout)
     1. [Wireless Setup](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Wireless-Setup)
-    1. OverlayFS
-    1. Installing Packages (opkg repository)
+    1. [GMenu2X](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/GMenu2X)
+    1. [OverlayFS](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/OverlayFS)
+    1. [Installing Packages (opkg repository)](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/opkg)
 * Boot Process
     1. u-boot Bootloader
     1. Pre-init

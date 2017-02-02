@@ -19,13 +19,20 @@ A common issue is that some sd cards don't seem to work in the Zipit. If you hav
 
 # Internal Flash
 
-An easy installation script/rootfs is available to install various Linux distributions on the Zipit. It runs from sd card on a stock or u-boot Zipit. More information about the script is available [here](https://mozzwald.com/articles/z2uflashstock-v0-3). If your Zipit currently has the 2.6.29 kernel and boots with the "OpenZipit" Logo, follow the instructions [here](https://mozzwald.com/articles/z2uflasher-rootfs-for-2-6-29-openzipit) to get the u-boot bootloader before continuing. Follow these instruction to install the new bootloader and rootfs to internal flash:
+An easy installation script/rootfs is available to install various Linux distributions on the Zipit. It runs from sd card on a stock or u-boot Zipit. More information about the script is available [here](https://mozzwald.com/articles/z2uflashstock-v0-3). If your Zipit currently has the 2.6.29 kernel and boots with the "OpenZipit" Logo, follow the instructions [here](https://mozzwald.com/articles/z2uflasher-rootfs-for-2-6-29-openzipit) to get the u-boot bootloader before continuing. Follow these instruction to install the latest u-boot bootloader and bleeding edge rootfs to internal flash:
 
 * Format your sd card with a fat32 partition
 * Extract the [z2uFlasher zip file](https://mozzwald.com/zipit/u-boot/z2uFlashstock-v0.3.1_jffs_20161209.zip) to the sd card
+* Properly unmount/eject the sd card from the computer and insert into the Zipit
+* Plug in and Power on the Zipit; it should boot to the z2uFlasher menu
+* Use the menu to _Create a Backup_ if you wish
+* Choose _Install to Flash_ and select the bleeding edge install
+* When prompted to install u-boot and u-boot environment, choose _yes_
+* Allow to script to finish writing the mtdblocks (it may take a while)
+* When complete, it will notify you. Shutdown the Zipit and remove the sd card
+* Power on the Zipit and it should boot to bleeding edge from internal flash
 
-
-The internal 8Mb of NOR flash on the Zipit has this layout like for bleeding edge:
+The internal 8Mb of NOR flash on the Zipit has this layout for bleeding edge:
 
 | Mtdblock | Name | Size(bytes) | Start[hex] | Size[hex] |
 |:--------:|:--------:| -----------:| ----------:| ---------:|
@@ -36,4 +43,6 @@ The internal 8Mb of NOR flash on the Zipit has this layout like for bleeding edg
 | 4 | jffs2 | ? | ? | ? |
 | 5 | firmware | 8060928 | 0x50000 | 0x7B0000 |
 
-Flash partition sizes for the kernel, squashfs and jffs are automatically calculated at image creation time and follow the above layout. The _firmware_ image file contains the kernel, squashfs and jffs which can be written to to mtdblock5 (firmware) from a bleeding edge booted sd card. If you modify (add) packages (via menuconfig) and the image file is larger than 8060928 bytes, the openwrt build will exit with an error stating such. Reduce your installed packages and try again.
+Flash partition sizes for the kernel, squashfs and jffs are automatically calculated at image creation time and follow the above layout. Depending on package selection in the bleeding edge build, these partition sizes may change. If upgrading to a newer build, it is recommended to use the _firmware_ image file which will replace all three of these partitions in one write. Doing so will erase any files you have stored in the jffs2 partition, so you should backup any files you want to keep.
+
+The [_firmware_](https://mozzwald.com/zipit/openwrt/bleeding_edge/openwrt-pxa-firmware.img) image file contains the kernel, squashfs and jffs which can be written to to mtdblock5 (firmware) from a bleeding edge booted sd card: `dd if=openwrt-pxa-firmware.img of=/dev/mtdblock5`. 

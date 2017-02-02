@@ -1,4 +1,3 @@
-# Keymap Layout
 [![openwrt-zipit keymap](https://mozzwald.com/public/images/zipit/openwrt_keymap-thumb.png)](https://mozzwald.com/public/images/zipit/openwrt_keymap.png)
 
 The above image is the current keymap layout for openwrt-zipit. The numbers above each key are the designated keycodes used in the keymap file. Each key has several options depending on the modifier used and are color coded based on those modifiers:

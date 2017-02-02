@@ -1,3 +1,19 @@
-Introduction
-==================
-The bleeding edge openwrt-zipit distribution is based on openwrt trunk as of April, 27 2016. Openwrt trunk is also known as "bleeding edge" which is why this Zipit build has the same name. It has been modified to remove much of the default openwrt configuration and use a more bare bones busybox configuration. In addition, we have our own zipit-packages repository for games and other goodies not found in the regular openwrt distro. If you would like to try building your own rootfs or extra packages, [instructions](https://github.com/openwrt-zipit/openwrt-pxa-target "openwrt-zipit instructions") for building can be found in our [github repo](https://github.com/openwrt-zipit "openwrt-zipit github"). The binary package repository is [hosted here](https://mozzwald.com/zipit/index.php?dir=openwrt%2Fbleeding_edge%2F "bleeding edge directory") on [mozzwald.com](http://mozzwald.com "mozzwald.com").
+# openwrt-zipit Wiki Contents
+
+* [Introduction](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Introduction)
+* [Installation](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Installation)
+    1. [SD Card](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Installation)
+    1. [Internal Flash](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Installation)
+* Basic Usage
+    1. [Keyboard Layout](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Keyboard-Layout)
+    1. [Wireless Setup](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Wireless-Setup)
+    1. OverlayFS
+    1. Installing Packages (opkg repository)
+* Boot Process
+    1. u-boot Bootloader
+    1. Pre-init
+    1. Init
+* Package Specific Info
+    1. Gmu music player
+    1. Links browser
+    1. Netsurf browser

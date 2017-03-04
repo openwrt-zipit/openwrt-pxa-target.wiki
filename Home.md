@@ -16,6 +16,9 @@
     1. [Pre-init](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Boot-Process#pre-init)
     1. [Init](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Boot-Process#init)
     1. [Init Scripts](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Boot-Process#init-scripts)
+* [Development](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Development)
+    1. [Build openwrt-zipit from source](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Development#Build-openwrt-zipit-from-source)
+    1. [Compiling on the Zipit](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Development#Compiling-on-the-Zipit)
 * Package Specific Info
     1. Gmu music player
     1. Links browser

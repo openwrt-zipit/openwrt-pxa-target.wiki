@@ -7,6 +7,7 @@
 * Basic Usage
     1. [First Boot Setup](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/First-Boot)
     1. [Keyboard Layout](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Keyboard-Layout)
+        * [ebindkeys daemon](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Keyboard-Layout#ebindkeys-daemon)
     1. [Wireless Setup](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/Wireless-Setup)
     1. [GMenu2X](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/GMenu2X)
     1. [OverlayFS](https://github.com/openwrt-zipit/openwrt-pxa-target/wiki/OverlayFS)

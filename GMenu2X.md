@@ -13,7 +13,7 @@ Press `m` to modify the selected application launcher
 The bottom status bar displays the following information (from left to right):
 
 * Free Disk Space
-* CPU Speed (not working)
+* CPU Speed
 * Time
 * Wifi Status: Red X = not connected, or green bars signal strength
 * Power: Plug = Plugged in/Full, Lightning Bolt = Plugged in/Charging, Battery Icon = Unplugged/Level
@@ -28,6 +28,9 @@ The bottom status bar displays the following information (from left to right):
 * `u`: USB menu
 * `r`: reload menu icons
 * `tab`: list running apps
+  * `Up` or `Down`: highlight app in list
+  * `Backspace`: kill highlighted app
+  * `Enter`: switch to the running app
 
 # Default Installed Programs
 
@@ -48,6 +51,6 @@ The bottom status bar displays the following information (from left to right):
 # Multitasking
 Depending on how an application launcher is configured, a program can be started and left running on a virtual terminal (tty). While in gmenu2x you can press the `tab` key to view a list of currently running applications and select one to switch to it.
 
-After starting an application you can return to gmenu2x by pressing the `home` key. If the app is configured to stay running, gmenu2x will appear and the app will stay running on it's tty. `tab` can be used to switch back to it. You can also switch between tty's by using the key combo `Altgr` + `left` (up) or `Altgr` + `right` (down). 
+After starting an application you can return to gmenu2x by pressing the `home` key. If the app is configured to stay running, gmenu2x will appear and the app will stay running on it's tty. `tab` can be used to switch back to it. You can also switch between tty's by using the key combo `Altgr` + `left` or `Altgr` + `right`. 
 
 tty1 is used by init to start gmenu2x and is _usually_ taken. tty2 is used by the ebindkeys daemon and is always taken. The gmenu2x gui _usually_ runs on tty3. The remaining tty's will be your running apps (if there are any).

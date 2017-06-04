@@ -47,4 +47,5 @@ The internal 8Mb of NOR flash on the Zipit has this layout for bleeding edge:
 
 Flash partition sizes for the kernel, squashfs and jffs are automatically calculated at image creation time and follow the above layout. Depending on package selection in the bleeding edge build, these partition sizes may change. If upgrading to a newer build, it is recommended to use the _firmware_ image file which will replace all three of these partitions in one write. Doing so will erase any files you have stored in the jffs2 partition; you should backup any files you want to keep.
 
+## Upgrading Internal Flash
 The [_firmware_](https://mozzwald.com/zipit/openwrt/bleeding_edge/openwrt-pxa-firmware.img) image file contains the kernel, squashfs and jffs which can be written to to mtdblock5 (firmware) from a bleeding edge booted sd card: `dd if=openwrt-pxa-firmware.img of=/dev/mtdblock5`. 

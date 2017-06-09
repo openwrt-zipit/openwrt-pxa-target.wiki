@@ -24,7 +24,7 @@ An easy installation script/rootfs is available to install various Linux distrib
 Follow these instruction to install the latest u-boot bootloader and bleeding edge rootfs to internal flash:
 
 * Format your sd card with a fat32 partition
-* Extract the [z2uFlasher zip file](https://mozzwald.com/zipit/u-boot/z2uFlashstock-v0.3.1_jffs_20161209.zip) to the sd card
+* Extract the [z2uFlashstock zip file](https://mozzwald.com/zipit/u-boot/z2uFlashstock-v0.3.1_jffs_20170609.zip) to the sd card
 * Properly unmount/eject the sd card from the computer and insert into the Zipit
 * Plug in and Power on the Zipit; it should boot to the z2uFlasher menu
 * Use the menu to _Create a Backup_ if you wish
